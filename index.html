@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>CyberLearn</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    width: 400px;
+    text-align: center;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #38bdf8;
+}
+button:hover {
+    background: #0ea5e9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🛡 CyberLearn</h1>
+
+    <p id="scenario">Загрузка...</p>
+
+    <button onclick="answer(true)">Безопасно</button>
+    <button onclick="answer(false)">Фишинг</button>
+
+    <p id="result"></p>
+
+    <button onclick="next()">Далее</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
